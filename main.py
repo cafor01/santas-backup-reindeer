@@ -5,7 +5,7 @@ import os
 import sys
 from pathlib import Path
 
-LINE = "Dither, Santa's backup reindeer: he'll dash in three to five business days."
+LINE = "Stan By, Santa's backup reindeer: bag's packed, harness oiled, waiting since 1986."
 
 DEFAULT_OUTPUT = "/output/entry.txt"
 
