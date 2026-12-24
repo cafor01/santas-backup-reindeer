@@ -4,7 +4,7 @@
 [![make.fun rank](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/cafor01/santas-backup-reindeer/rank.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 [![make.fun reward](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/cafor01/santas-backup-reindeer/reward.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 
-> Stan By, Santa's backup reindeer: bag's packed, harness oiled, waiting since 1986.
+> Stan By, Santa's backup reindeer: packed, harness oiled, on call since 1986.
 
 ## Run
 
@@ -35,14 +35,15 @@ and voice. Shortlisted five (`Dither`, `Blitzn't`, `Stan By`, `Eggnog`,
 joke in one sentence and still find it funny.
 
 A first pick, `Dither` (a pun on Dasher), was sent back by a round-one review that
-scored `Stan By` higher on originality and character. The final line keeps the
-name pun (Stan By / standby) and the packed-bag-since-1986 mechanism, tightened
-to three beats: "bag's packed, harness oiled, waiting since 1986." It is 82
-characters, well inside the 160-character cap.
+scored `Stan By` higher on originality and character. Round two flagged economy,
+so the line was tightened to its final form, keeping the name pun (Stan By /
+standby) and the packed-bag-since-1986 mechanism in three clipped beats: "packed,
+harness oiled, on call since 1986." It is 76 characters, well inside the
+160-character cap.
 
 ## Validation
 
-- The line is a single line of English, 82 characters, <= 160, UTF-8.
+- The line is a single line of English, 76 characters, <= 160, UTF-8.
 - The bytes are identical when written through the argument override and the
   environment override to two separate directories.
 - `main.py` uses only the standard library (`os`, `sys`, `pathlib`), has the
